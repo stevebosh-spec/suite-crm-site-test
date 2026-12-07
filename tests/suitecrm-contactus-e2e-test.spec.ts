@@ -60,6 +60,7 @@ test.describe("test of validation error messages", () => {
       page.locator(':text-is("Please Enter Your Last Name")'),
     ).toHaveText("Please Enter Your Last Name");
   });
+  
   test("Validation errors Company Name", async ({ page }) => {
     await page.getByRole("button", { name: "Send message" }).click();
     await expect(
